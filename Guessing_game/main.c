@@ -20,7 +20,7 @@ int main() {
     
    attempts++;
    if(guess == secret){
-  printf("You win the Game in %d attempts.",attempts);
+  printf("You win the Game in %d attempts.\n",attempts);
   if(attempts > 7)
   printf("You Need Some Practise.");
   else
